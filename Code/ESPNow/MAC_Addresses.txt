@@ -1,0 +1,19 @@
+Master Leg:
+14:2b:2f:c2:1f:ec
+uint8_t mainMAC[] = {0x14, 0x2B, 0x2F, 0xC2, 0x1F, 0xEC}; //Leg Master Board
+
+Vertical Actuator:
+c8:f0:9e:c0:50:44
+uint8_t vertMAC[] = {0xC8, 0xF0, 0x9E, 0xC0, 0x50, 0x44}; //Leg Vertical Actuator Board
+
+Horizontal Actuators:
+d8:bc:38:68:81:cc
+uint8_t horizMAC[] = {0xD8, 0xBC, 0x38, 0x68, 0x81, 0xCC}; //Leg Horizontal Actuators Board
+
+Prototype Master:
+3c:8a:1f:5d:96:88
+uint8_t pMainMAC[] = {0x3C, 0x8A, 0x1F, 0x5D, 0x96, 0x88}; //Prototype Master Board
+
+Prototype Actuator:
+30:c9:22:ce:62:b8
+uint8_t pActMAC[] = {0x30, 0xC9, 0x22, 0xCE, 0x62, 0xB8}; //Prototype Actuator Board

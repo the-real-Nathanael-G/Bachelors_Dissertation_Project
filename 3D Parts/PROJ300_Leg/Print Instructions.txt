@@ -1,0 +1,14 @@
+TPU:
+-Foot x1
+
+As High Quality as Possible, Any PLA Filament:
+-All Models x3
+
+
+High Quality, Black PLA
+-Encoder_Mount_H x2
+-End_Mount_H x2
+-Front_Mount_H x2
+-Gearbox_Wall x3
+-Motor_Housing x3
+-Everything Else x1
